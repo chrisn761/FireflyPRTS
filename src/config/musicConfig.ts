@@ -48,6 +48,27 @@ meting: {
 	local: {
 		playlist: [
 			{
+				name: "定玄",
+				artist: "鸣潮先约电台 / 黄霄雲 / 杨秉音",
+				url: "/assets/music/music/鸣潮先约电台 _ 黄霄雲 _ 杨秉音 - 定玄.mp3",
+				cover: "/assets/music/cover/鸣潮先约电台 _ 黄霄雲 _ 杨秉音 - 定玄.jpg",
+				lrc: "/assets/music/lrc/鸣潮先约电台 _ 黄霄雲 _ 杨秉音 - 定玄.lrc",
+			},
+			{
+				name: "Where Life Blooms (花与生命之咏)",
+				artist: "沐可linda / Elena Borroni",
+				url: "/assets/music/music/沐可linda _ Elena Borroni - Where Life Blooms (花与生命之咏).mp3",
+				cover: "/assets/music/cover/沐可linda _ Elena Borroni - Where Life Blooms (花与生命之咏).jpg",
+				lrc: "/assets/music/lrc/沐可linda _ Elena Borroni - Where Life Blooms (花与生命之咏).lrc",
+			},
+			{
+				name: "Triple Threat",
+				artist: "三Z-STUDIO / HOYO-MiX",
+				url: "/assets/music/music/三Z-STUDIO _ HOYO-MiX - Triple Threat.mp3",
+				cover: "/assets/music/cover/三Z-STUDIO _ HOYO-MiX - Triple Threat.jpg",
+				lrc: "/assets/music/lrc/三Z-STUDIO _ HOYO-MiX - Triple Threat.lrc",
+			},
+			{
 				name: "RUNNING FOR YOUR LIFE (无所遁藏)",
 				artist: "鸣潮先约电台 / Casey Lee Williams",
 				url: "/assets/music/music/鸣潮先约电台 _ Casey Lee Williams - RUNNING FOR YOUR LIFE (无所遁藏).mp3",
